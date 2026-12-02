@@ -18,7 +18,7 @@ The interface is structured to be easily adapted for different themes or occasio
 
 * **Customizable UI:** Names, messages, calendar dates, and `PROGMEM` bitmap icons/animations can be modified directly in the sketch.
 * **Birthday Theme Example:** Includes a 25-frame intro animation, sequential greeting screens, and a looping heart animation around the recipient's name.
-* **Physical Controls:** 3 tactile buttons for Volume Up, Volume Down, and Play/Pause.
+* **Physical Controls:** 5 tactile buttons for Volume Up, Volume Down, Next Song, Prev Song and Play/Pause.
 * **Portable Design:** Runs on an external battery with a built-in 3W speaker and a custom-fitted enclosure.
 
 ---
